@@ -1,6 +1,6 @@
 # User Evaluation
 
-Survey used to evaluate the VR Application: [Survey](https://forms.gle/Zt92EQFY1YnZp3it9)
+Survey used to evaluate the VR Application: **[Survey](https://forms.gle/Zt92EQFY1YnZp3it9)**
 <hr/>
 
 ### Motivation
