@@ -9,10 +9,12 @@ You may excess the surveys here:
 [After](https://forms.gle/doG6Dy6TNSgrpjgc9)
 
 **Credits**
-* Lim Guan Hui
-* Yew Jia Zheng
-* Chua Teck Lee
-* Jamie Thomas Kong Ning Ning
-* Leong Jun Xiang
-* Ting Shu Mei
-* Muhammad Amirul Bin Zaol-kefli
+| Team Members | SIT-ID | Role & Contribution |
+| --- | --- | --- |
+| Lim Guan Hui | 2000552 | Project Lead & Programming Champion |
+| Chua Teck Lee | 2000594 | Documentation Champion |
+| Leong Jun Xiang | 2000857 | Demo & Video Champion |
+| Jamie Thomas Kong | 2001644 | Demo & Video Champion |
+| Ting Shu Mei | 2002778 | User Evaluation Champion |
+| Muhammad Amirul Bin Zaol-kefli | 2000526 | User Evaluation Champion |
+| Yew Jia Zheng | 2000696 | User Evaluation Champion |
