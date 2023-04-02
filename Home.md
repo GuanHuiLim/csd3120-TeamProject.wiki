@@ -4,6 +4,10 @@ The motivation for this project is to improve on the **Virtual Reality Sickness*
 
 To achieve this, we have decided to use Unity 3D as our main development tool as we are more familiar with it as game developers ourselves. **[Add Other Libraries/Packages Here]** are also used to implement some of the interactions to provide the application with more immersion.  
 
+You may excess the surveys here:  
+[Before](https://forms.gle/Zt92EQFY1YnZp3it9)  
+[After](https://forms.gle/doG6Dy6TNSgrpjgc9)
+
 **Credits**
 * Lim Guan Hui
 * Yew Jia Zheng
