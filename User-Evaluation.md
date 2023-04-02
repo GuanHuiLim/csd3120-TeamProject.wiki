@@ -72,8 +72,6 @@ Looking at the results for the Flow State Scale, it is rather split on whether u
 
 ### Improvements
 
-**Template For Each New Feature:** With the data collected, we have decided to **[add improvements here]**, because **[add reason for improvement]**. For example, **[add example here]**. By adding **[feature]**, **[add the reason for feature/improvement]**
-
 ### Blade Mode
 
 With the data collected, we have decided to add the Blade Mode feature, because some players think the objects are flying too fast at them and they cannot react in time. It also gives them more time to play with cutting the mesh into different pieces. By adding the Blade Mode feature, we allow for players to play according to their skill level and give them greater freedom to play the way they want to, and in turn increasing the flow that players can potentially experience.
