@@ -94,4 +94,4 @@ The movement provided by the prefab in the WebXR export template scene is quite 
 
 ### Conclusion
 
-With the improvements implemented to the VR Application, we have come to conclude that to reduce **Virtual Reality Sickness** and to increase **Flow State Scale**, we have to [state what is the general feature used to improve]
+With the improvements implemented to the VR Application, we have come to conclude that to reduce **Virtual Reality Sickness** and to increase **Flow State Scale**, we should aim to make the game more engaging and realistic, as these aspects seem to directly impact the user's experience in these areas.
