@@ -99,6 +99,6 @@ To put things into perspective, here is the data collected from the playtesting 
 
 <hr/>
 
-### Conclusion
+## Conclusion
 
 With the improvements implemented to the VR Application, we have come to conclude that to reduce **Virtual Reality Sickness** and to increase **Flow State Scale**, we have to [state what is the general feature used to improve]
