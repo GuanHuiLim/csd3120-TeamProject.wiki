@@ -5,16 +5,16 @@ The survey used to evaluate the VR Application: **[Survey](https://forms.gle/Zt9
 As the motivation behind this project is to reduce the **Virtual Reality Sickness** and increase the **Flow State Scale** of the VR Application, we have decided to use both **VRSQ (Virtual Reality Sickness Questionnaire)** and **FSSQ (Flow State Scale Questionnaire)** to determine whether we have accomplished our end goal of this project.
 
 To put things into perspective, here is the data collected from the playtesting session for the initial project. 
-## Virtual Reality Sickness Questionnaire(VRSQ)  
-### Hardware  
+### Virtual Reality Sickness Questionnaire(VRSQ)  
+#### Hardware  
 <img src="https://user-images.githubusercontent.com/13743750/229268418-4b511c69-ec42-4e60-8963-8cda8852bbc6.png" width="45%"></img>   
-### Image  
+#### Image  
 <img src="https://user-images.githubusercontent.com/13743750/229268633-e2fe0c7a-7d55-4c36-9b88-802c50c1f750.png" width="45%"></img> 
 <img src="https://user-images.githubusercontent.com/13743750/229268717-968fb6eb-d56c-4b54-ae2a-98c4f87875aa.png" width="45%"></img> 
 <img src="https://user-images.githubusercontent.com/13743750/229268817-9120234c-2b64-42ea-96d7-05c8becdf9fd.png" width="45%"></img> 
 <img src="https://user-images.githubusercontent.com/13743750/229269029-80b2e012-4e64-4a36-b10f-d9db989e5a0d.png" width="45%"></img> 
 <img src="https://user-images.githubusercontent.com/13743750/229269349-75980833-6b5f-4a7e-846a-ede20870160c.png" width="45%"></img> 
-### Controls
+#### Controls
 <img src="https://user-images.githubusercontent.com/13743750/229269658-50b7ec5f-983c-4e97-b52e-168654114c1c.png" width="45%"></img> 
 <img src="https://user-images.githubusercontent.com/13743750/229269684-369fd6c6-686e-4276-9b2a-e3669d003341.png" width="45%"></img> 
 <img src="https://user-images.githubusercontent.com/13743750/229269720-55e816b5-f3ac-4f4b-9525-eb4260e0782f.png" width="45%"></img> 
@@ -22,7 +22,7 @@ To put things into perspective, here is the data collected from the playtesting 
 <img src="https://user-images.githubusercontent.com/13743750/229270675-d11d058c-b1fa-4346-b3ca-773ae0433751.png" width="45%"></img> 
 <img src="https://user-images.githubusercontent.com/13743750/229270676-6b4021c7-20f1-494f-8a66-43dcaf17a3c6.png" width="45%"></img> 
 <img src="https://user-images.githubusercontent.com/13743750/229269871-ea3ae81f-7119-4c26-b77a-1d4013b347af.png" width="45%"></img> 
-## Flow State Scale Questionnaire(FSS)  
+### Flow State Scale Questionnaire(FSS)  
 <img src="https://user-images.githubusercontent.com/13743750/229275606-aa0efb34-b606-4890-898c-284c85d193ee.png" width="45%"></img> 
 <img src="https://user-images.githubusercontent.com/13743750/229275608-816e41aa-56a5-4ea2-9163-87f072c67087.png" width="45%"></img> 
 <img src="https://user-images.githubusercontent.com/13743750/229275610-5eb4145a-d7d3-4b97-b05d-f521d06f08c0.png" width="45%"></img> 
@@ -40,14 +40,14 @@ Looking at the results for the Flow State Scale, it is rather split on whether u
 
 <hr/>
 
-### Improvements
+## Improvements
 
 **Template For Each New Feature:**
 With the data collected, we have decided to **[add improvements here]**, because **[add reason for improvement]**. For example, **[add example here]**. By adding **[feature]**, **[add the reason for feature/improvement]**
 
 To put things into perspective, here is the data collected from the playtesting session for the project after the improvements were implemented.  
-## Virtual Reality Sickness Questionnaire(VRSQ) 
-### Image  
+### Virtual Reality Sickness Questionnaire(VRSQ) 
+#### Image  
 <img src="https://user-images.githubusercontent.com/13743750/229353589-4ec92387-387d-4aaf-bdc7-ed5ec5fb1ae4.png" width="45%"></img> 
 <img src="https://user-images.githubusercontent.com/13743750/229353591-1ecbb603-cab5-4bc9-a0c2-2ee736018167.png" width="45%"></img> 
 <img src="https://user-images.githubusercontent.com/13743750/229353593-9133a3d5-a16d-417a-80f2-759e7b8ce717.png" width="45%"></img> 
@@ -59,7 +59,7 @@ To put things into perspective, here is the data collected from the playtesting 
 <img src="https://user-images.githubusercontent.com/13743750/229353603-31e8fb4a-24f9-4b66-a0f6-ae19f022ef41.png" width="45%"></img> 
 <img src="https://user-images.githubusercontent.com/13743750/229353604-0c3a1e97-132d-4912-8d4b-791a8fc8c710.png" width="45%"></img> 
 
-### Controls
+#### Controls
 <img src="https://user-images.githubusercontent.com/13743750/229353725-f062ebb4-5eeb-4524-bcd6-fc2e7964218a.png" width="45%"></img> 
 <img src="https://user-images.githubusercontent.com/13743750/229353732-03ded859-e2eb-4f70-b961-7da899f9c4a2.png" width="45%"></img> 
 <img src="https://user-images.githubusercontent.com/13743750/229353733-ce92ce38-5422-493a-9135-c0e76d173b79.png" width="45%"></img> 
@@ -75,7 +75,7 @@ To put things into perspective, here is the data collected from the playtesting 
 <img src="https://user-images.githubusercontent.com/13743750/229353749-f7433bef-f225-4b57-a12f-54e085202aa4.png" width="45%"></img> 
 <img src="https://user-images.githubusercontent.com/13743750/229353751-76add23c-ba20-49b2-abbc-1797ee6cf50d.png" width="45%"></img> 
 
-## Flow State Scale Questionnaire(FSS)  
+### Flow State Scale Questionnaire(FSS)  
 <img src="https://user-images.githubusercontent.com/13743750/229354225-8573ba8a-cd24-4dd9-a8d8-b80d9ae80594.png" width="45%"></img> 
 <img src="https://user-images.githubusercontent.com/13743750/229354226-b119656a-44be-428c-bbf5-002f0d17ab0a.png" width="45%"></img> 
 <img src="https://user-images.githubusercontent.com/13743750/229354227-ac8b7818-4e0f-4414-8147-81be4717e577.png" width="45%"></img> 
